@@ -1,0 +1,7 @@
+selenium
+webdriver-manager
+fastapi
+uvicorn
+requests
+psycopg2-binary
+apache-airflow
